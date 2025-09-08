@@ -1,0 +1,5 @@
+{
+	"hooks": {
+		"pre-commit": "npm run update-i18n-types && git add messages/en.d.json.ts && npm run lint"
+	}
+}
