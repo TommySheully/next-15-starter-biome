@@ -1,0 +1,408 @@
+/* Импорт Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap");
+
+@import "./typography.css";
+
+/* biome-ignore lint: Tailwind CSS v4 @theme directive */
+@theme {
+	/* Primary colors - OKLCH format */
+	--color-primary-400: oklch(0.75 0.15 25);
+	--color-primary-500: oklch(0.7 0.16 25);
+	--color-primary-600: oklch(0.65 0.17 25);
+	--color-primary-700: oklch(0.55 0.18 25);
+	--color-primary-800: oklch(0.45 0.19 25);
+
+	/* Secondary colors - OKLCH format */
+	--color-secondary-400: oklch(0.75 0.02 0);
+	--color-secondary-500: oklch(0.7 0.02 0);
+	--color-secondary-600: oklch(0.6 0.02 0);
+	--color-secondary-700: oklch(0.5 0.02 0);
+	--color-secondary-800: oklch(0.4 0.02 0);
+
+	/* Additional colors */
+	--color-additional-gray: oklch(0.75 0.02 0);
+	--color-additional-dark-gray: oklch(0.25 0.02 0);
+
+	/* Background colors */
+	--color-background-layer: oklch(1 0 0);
+	--color-background-layer-bottom: oklch(1 0 0);
+	--color-background-stroke: oklch(0 0 0 / 0.1);
+	--color-background-line: oklch(0 0 0 / 0.05);
+	--color-background-modal: oklch(1 0 0);
+
+	/* Pure colors */
+	--color-pure-base: oklch(0 0 0);
+	--color-pure-white: oklch(1 0 0);
+	--color-pure-black: oklch(0 0 0);
+	--color-pure-red: oklch(0.6 0.2 25);
+	--color-pure-green: oklch(0.65 0.15 140);
+	--color-pure-yellow: oklch(0.8 0.15 85);
+	--color-pure-blue: oklch(0.7 0.2 250);
+
+	/* Transparency colors - Base */
+	--color-transparence-base-3: oklch(0 0 0 / 0.03);
+	--color-transparence-base-5: oklch(0 0 0 / 0.05);
+	--color-transparence-base-8: oklch(0 0 0 / 0.08);
+	--color-transparence-base-10: oklch(0 0 0 / 0.1);
+	--color-transparence-base-12: oklch(0 0 0 / 0.12);
+	--color-transparence-base-20: oklch(0 0 0 / 0.2);
+	--color-transparence-base-30: oklch(0 0 0 / 0.3);
+	--color-transparence-base-40: oklch(0 0 0 / 0.4);
+	--color-transparence-base-60: oklch(0 0 0 / 0.6);
+	--color-transparence-base-80: oklch(0 0 0 / 0.8);
+
+	/* Transparency colors - Primary */
+	--color-transparence-primary-3: oklch(0.65 0.17 25 / 0.03);
+	--color-transparence-primary-5: oklch(0.65 0.17 25 / 0.05);
+	--color-transparence-primary-10: oklch(0.65 0.17 25 / 0.1);
+	--color-transparence-primary-15: oklch(0.65 0.17 25 / 0.15);
+	--color-transparence-primary-20: oklch(0.65 0.17 25 / 0.2);
+	--color-transparence-primary-30: oklch(0.65 0.17 25 / 0.3);
+
+	/* Transparency colors - Green */
+	--color-transparence-green-10: oklch(0.65 0.15 140 / 0.1);
+	--color-transparence-green-20: oklch(0.65 0.15 140 / 0.2);
+	--color-transparence-green-30: oklch(0.65 0.15 140 / 0.3);
+
+	/* Transparency colors - Red */
+	--color-transparence-red-10: oklch(0.6 0.2 25 / 0.1);
+	--color-transparence-red-20: oklch(0.6 0.2 25 / 0.2);
+	--color-transparence-red-30: oklch(0.6 0.2 25 / 0.3);
+
+	/* Transparency colors - Yellow */
+	--color-transparence-yellow-10: oklch(0.8 0.15 85 / 0.1);
+	--color-transparence-yellow-20: oklch(0.8 0.15 85 / 0.2);
+	--color-transparence-yellow-30: oklch(0.8 0.15 85 / 0.3);
+
+	/* Transparency colors - Blue */
+	--color-transparence-blue-10: oklch(0.7 0.2 250 / 0.1);
+	--color-transparence-blue-20: oklch(0.7 0.2 250 / 0.2);
+	--color-transparence-blue-30: oklch(0.7 0.2 250 / 0.3);
+
+	/* Transparency colors - White/Black */
+	--color-transparence-white-20: oklch(1 0 0 / 0.2);
+	--color-transparence-white-30: oklch(1 0 0 / 0.3);
+	--color-transparence-black-40: oklch(0 0 0 / 0.4);
+}
+
+/* Dark theme */
+.dark {
+	/* biome-ignore lint: Tailwind CSS v4 @theme directive */
+	@theme {
+		/* Primary colors - Dark theme OKLCH */
+		--color-primary-400: oklch(0.75 0.15 25);
+		--color-primary-500: oklch(0.7 0.16 25);
+		--color-primary-600: oklch(0.65 0.17 25);
+		--color-primary-700: oklch(0.55 0.18 25);
+		--color-primary-800: oklch(0.45 0.19 25);
+
+		/* Secondary colors - Dark theme OKLCH */
+		--color-secondary-400: oklch(0.5 0.02 0);
+		--color-secondary-500: oklch(0.45 0.02 0);
+		--color-secondary-600: oklch(0.35 0.02 0);
+		--color-secondary-700: oklch(0.25 0.02 0);
+		--color-secondary-800: oklch(0.2 0.02 0);
+
+		/* Background colors - Dark theme */
+		--color-background-layer: oklch(1 0 0 / 0.05);
+		--color-background-layer-bottom: oklch(0 0 0 / 0.15);
+		--color-background-stroke: oklch(1 0 0 / 0.1);
+		--color-background-line: oklch(1 0 0 / 0.05);
+		--color-background-modal: oklch(0.2 0.01 0);
+
+		/* Pure colors - Dark theme */
+		--color-pure-base: oklch(1 0 0);
+		--color-pure-white: oklch(1 0 0);
+		--color-pure-black: oklch(0 0 0);
+
+		/* Transparency colors - Dark theme */
+		--color-transparence-base-3: oklch(1 0 0 / 0.03);
+		--color-transparence-base-5: oklch(1 0 0 / 0.05);
+		--color-transparence-base-8: oklch(1 0 0 / 0.08);
+		--color-transparence-base-10: oklch(1 0 0 / 0.1);
+		--color-transparence-base-12: oklch(1 0 0 / 0.12);
+		--color-transparence-base-20: oklch(1 0 0 / 0.2);
+		--color-transparence-base-30: oklch(1 0 0 / 0.3);
+		--color-transparence-base-40: oklch(1 0 0 / 0.4);
+		--color-transparence-base-60: oklch(1 0 0 / 0.6);
+		--color-transparence-base-80: oklch(1 0 0 / 0.8);
+
+		/* Transparency colors - Primary (same for dark theme) */
+		--color-transparence-primary-3: oklch(0.65 0.17 25 / 0.03);
+		--color-transparence-primary-5: oklch(0.65 0.17 25 / 0.05);
+		--color-transparence-primary-10: oklch(0.65 0.17 25 / 0.1);
+		--color-transparence-primary-15: oklch(0.65 0.17 25 / 0.15);
+		--color-transparence-primary-20: oklch(0.65 0.17 25 / 0.2);
+		--color-transparence-primary-30: oklch(0.65 0.17 25 / 0.3);
+
+		/* Transparency colors - Green (same for dark theme) */
+		--color-transparence-green-10: oklch(0.65 0.15 140 / 0.1);
+		--color-transparence-green-20: oklch(0.65 0.15 140 / 0.2);
+		--color-transparence-green-30: oklch(0.65 0.15 140 / 0.3);
+
+		/* Transparency colors - Red (same for dark theme) */
+		--color-transparence-red-10: oklch(0.6 0.2 25 / 0.1);
+		--color-transparence-red-20: oklch(0.6 0.2 25 / 0.2);
+		--color-transparence-red-30: oklch(0.6 0.2 25 / 0.3);
+
+		/* Transparency colors - Yellow (same for dark theme) */
+		--color-transparence-yellow-10: oklch(0.8 0.15 85 / 0.1);
+		--color-transparence-yellow-20: oklch(0.8 0.15 85 / 0.2);
+		--color-transparence-yellow-30: oklch(0.8 0.15 85 / 0.3);
+
+		/* Transparency colors - Blue (same for dark theme) */
+		--color-transparence-blue-10: oklch(0.7 0.2 250 / 0.1);
+		--color-transparence-blue-20: oklch(0.7 0.2 250 / 0.2);
+		--color-transparence-blue-30: oklch(0.7 0.2 250 / 0.3);
+
+		/* Transparency colors - White/Black (same for dark theme) */
+		--color-transparence-white-20: oklch(1 0 0 / 0.2);
+		--color-transparence-white-30: oklch(1 0 0 / 0.3);
+		--color-transparence-black-40: oklch(0 0 0 / 0.4);
+	}
+}
+
+@layer base {
+	:root {
+		/* Font families */
+		--font-family-sans:
+			"Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+			"Helvetica Neue", Arial, "Noto Sans", sans-serif;
+		--font-family-serif: "Georgia", Cambria, "Times New Roman", Times, serif;
+		--font-family-mono:
+			"JetBrains Mono", "Fira Code", Consolas, "Liberation Mono", Menlo, Courier,
+			monospace;
+		--font-family-display: "Inter", system-ui, sans-serif;
+		--font-family-body: "Inter", system-ui, sans-serif;
+
+		/* Tailwind CSS v4 Colors - OKLCH format */
+		--color-primary-400: oklch(0.75 0.15 25);
+		--color-primary-500: oklch(0.7 0.16 25);
+		--color-primary-600: oklch(0.65 0.17 25);
+		--color-primary-700: oklch(0.55 0.18 25);
+		--color-primary-800: oklch(0.45 0.19 25);
+
+		--color-secondary-400: oklch(0.75 0.02 0);
+		--color-secondary-500: oklch(0.7 0.02 0);
+		--color-secondary-600: oklch(0.6 0.02 0);
+		--color-secondary-700: oklch(0.5 0.02 0);
+		--color-secondary-800: oklch(0.4 0.02 0);
+
+		--color-additional-gray: oklch(0.75 0.02 0);
+		--color-additional-dark-gray: oklch(0.25 0.02 0);
+
+		/* Background colors */
+		--color-background-layer: oklch(1 0 0);
+		--color-background-layer-bottom: oklch(1 0 0);
+		--color-background-stroke: oklch(0 0 0 / 0.1);
+		--color-background-line: oklch(0 0 0 / 0.05);
+		--color-background-modal: oklch(1 0 0);
+
+		/* Pure colors */
+		--color-pure-base: oklch(0 0 0);
+		--color-pure-white: oklch(1 0 0);
+		--color-pure-black: oklch(0 0 0);
+		--color-pure-red: oklch(0.6 0.2 25);
+		--color-pure-green: oklch(0.65 0.15 140);
+		--color-pure-yellow: oklch(0.8 0.15 85);
+		--color-pure-blue: oklch(0.7 0.2 250);
+
+		/* Legacy color mappings (keeping for compatibility) */
+		--animate-gradient-move: gradientMove 3s ease infinite;
+
+		/*  figma */
+		--pure-base: 0 0% 0%;
+		--pure-white: 0 0% 100%;
+		--pure-black: 0 0% 0%;
+		--pure-red: 5 89% 49%;
+		--pure-green: 142 75% 43%;
+		--pure-yellow: 52 90% 40%;
+		--pure-blue: 217 89% 59%;
+
+		/* primary */
+		--primary-400: 5 100% 68%;
+		--primary-500: 5 100% 63%;
+		--primary-600: 5 100% 58%;
+		--primary-700: 5 72% 47%;
+		--primary-800: 5 67% 38%;
+
+		/* transparency */
+		--transparence-base-3: 0, 0%, 0%, 0.03;
+		--transparence-base-5: 0, 0%, 0%, 0.05;
+		--transparence-base-8: 0, 0%, 0%, 0.08;
+		--transparence-base-10: 0, 0%, 0%, 0.1;
+		--transparence-base-12: 0, 0%, 0%, 0.12;
+		--transparence-base-20: 0, 0%, 0%, 0.2;
+		--transparence-base-30: 0, 0%, 0%, 0.3;
+		--transparence-base-40: 0, 0%, 0%, 0.4;
+		--transparence-base-60: 0, 0%, 0%, 0.6;
+		--transparence-base-80: 0, 0%, 0%, 0.8;
+
+		--transparence-primary-3: 5, 100%, 58%, 0.03;
+		--transparence-primary-5: 5, 100%, 58%, 0.05;
+		--transparence-primary-10: 5, 100%, 58%, 0.1;
+		--transparence-primary-15: 5, 100%, 58%, 0.15;
+		--transparence-primary-20: 5, 100%, 58%, 0.2;
+		--transparence-primary-30: 5, 100%, 58%, 0.3;
+
+		--transparence-green-10: 142, 58%, 50%, 0.1;
+		--transparence-green-20: 142, 58%, 50%, 0.2;
+		--transparence-green-30: 142, 58%, 50%, 0.3;
+
+		--transparence-red-10: 5, 83%, 53%, 0.1;
+		--transparence-red-20: 5, 83%, 53%, 0.2;
+		--transparence-red-30: 5, 83%, 53%, 0.3;
+
+		--transparence-yellow-10: 52, 85%, 49%, 0.1;
+		--transparence-yellow-20: 52, 85%, 49%, 0.2;
+		--transparence-yellow-30: 52, 85%, 49%, 0.3;
+
+		--transparence-blue-10: 217, 89%, 59%, 0.1;
+		--transparence-blue-20: 217, 89%, 59%, 0.2;
+		--transparence-blue-30: 217, 89%, 59%, 0.3;
+
+		--transparence-white-20: 0, 0%, 100%, 0.2;
+		--transparence-black-40: 0, 0%, 0%, 0.4;
+
+		/*  backgrounds  */
+		--background-layer: 0, 0%, 100%, 1;
+		--background-layer-bottom: 0, 0%, 100%, 1;
+		--background-stroke: 0, 0%, 0%, 0.1;
+		--background-line: 0, 0%, 0%, 0.05;
+		--background-modal: 0, 0%, 100%, 1;
+
+		/* secondary */
+		--secondary-400: 0, 0%, 68%, 1;
+		--secondary-500: 0, 0%, 66%, 1;
+		--secondary-600: 0, 0%, 55%, 1;
+		--secondary-700: 0, 0%, 45%, 1;
+		--secondary-800: 0, 0%, 40%, 1;
+
+		--additional-gray: 0, 0%, 68%;
+		--additional-dark-gray: 0, 0%, 18%;
+	}
+
+	.dark {
+		/* Tailwind CSS v4 Colors - Dark theme OKLCH */
+		--color-primary-400: oklch(0.75 0.15 25);
+		--color-primary-500: oklch(0.7 0.16 25);
+		--color-primary-600: oklch(0.65 0.17 25);
+		--color-primary-700: oklch(0.55 0.18 25);
+		--color-primary-800: oklch(0.45 0.19 25);
+
+		--color-secondary-400: oklch(0.5 0.02 0);
+		--color-secondary-500: oklch(0.45 0.02 0);
+		--color-secondary-600: oklch(0.35 0.02 0);
+		--color-secondary-700: oklch(0.25 0.02 0);
+		--color-secondary-800: oklch(0.2 0.02 0);
+
+		--color-background-layer: oklch(1 0 0 / 0.05);
+		--color-background-layer-bottom: oklch(0 0 0 / 0.15);
+		--color-background-stroke: oklch(1 0 0 / 0.1);
+		--color-background-line: oklch(1 0 0 / 0.05);
+		--color-background-modal: oklch(0.2 0.01 0);
+
+		--color-pure-base: oklch(1 0 0);
+		--color-pure-white: oklch(1 0 0);
+		--color-pure-black: oklch(0 0 0);
+
+		/*  figma */
+		--pure-base: 0 0% 100%;
+		--pure-white: 0 0% 100%;
+		--pure-black: 0 0% 0%;
+		--pure-red: 5 89% 50%;
+		--pure-green: 142 58% 50%;
+		--pure-yellow: 52 85% 49%;
+		--pure-blue: 217 89% 59%;
+
+		/* primary */
+		--primary-400: 5 100% 68%;
+		--primary-500: 5 100% 63%;
+		--primary-600: 5 100% 58%;
+		--primary-700: 5 72% 47%;
+		--primary-800: 5 67% 38%;
+
+		/* transparency */
+		--transparence-base-3: 0, 0%, 100%, 0.03;
+		--transparence-base-5: 0, 0%, 100%, 0.05;
+		--transparence-base-8: 0, 0%, 100%, 0.08;
+		--transparence-base-10: 0, 0%, 100%, 0.1;
+		--transparence-base-12: 0, 0%, 100%, 0.12;
+		--transparence-base-20: 0, 0%, 100%, 0.2;
+		--transparence-base-30: 0, 0%, 100%, 0.3;
+		--transparence-base-40: 0, 0%, 100%, 0.4;
+		--transparence-base-60: 0, 0%, 100%, 0.6;
+		--transparence-base-80: 0, 0%, 100%, 0.8;
+
+		--transparence-primary-3: 5, 100%, 58%, 0.03;
+		--transparence-primary-5: 5, 100%, 58%, 0.05;
+		--transparence-primary-10: 5, 100%, 58%, 0.1;
+		--transparence-primary-15: 5, 100%, 58%, 0.15;
+		--transparence-primary-20: 5, 100%, 58%, 0.2;
+		--transparence-primary-30: 5, 100%, 58%, 0.3;
+
+		--transparence-green-10: 142, 58%, 50%, 0.1;
+		--transparence-green-20: 142, 58%, 50%, 0.2;
+		--transparence-green-30: 142, 58%, 50%, 0.3;
+
+		--transparence-red-10: 5, 83%, 53%, 0.1;
+		--transparence-red-20: 5, 83%, 53%, 0.2;
+		--transparence-red-30: 5, 83%, 53%, 0.3;
+
+		--transparence-yellow-10: 52, 85%, 49%, 0.1;
+		--transparence-yellow-20: 52, 85%, 49%, 0.2;
+		--transparence-yellow-30: 52, 85%, 49%, 0.3;
+
+		--transparence-blue-10: 217, 89%, 59%, 0.1;
+		--transparence-blue-20: 217, 89%, 59%, 0.2;
+		--transparence-blue-30: 217, 89%, 59%, 0.3;
+
+		--transparence-white-20: 0, 0%, 100%, 0.2;
+		--transparence-white-30: 0, 0%, 100%, 0.3;
+		--transparence-black-40: 0, 0%, 0%, 0.4;
+
+		/*  backgrounds  */
+		--background-layer: 0, 0%, 100%, 0.05;
+		--background-layer-bottom: 0, 0%, 0%, 0.15;
+		--background-stroke: 0, 0%, 100%, 0.1;
+		--background-line: 0, 0%, 100%, 0.05;
+		--background-modal: 20, 4%, 16%, 1;
+
+		/* secondary */
+		--secondary-400: 300, 2%, 42%, 1;
+		--secondary-500: 300, 2%, 43%, 1;
+		--secondary-600: 300, 2%, 30%, 1;
+		--secondary-700: 300, 2%, 22%, 1;
+		--secondary-800: 300, 2%, 18%, 1;
+
+		--additional-gray: 0, 0%, 68%;
+		--additional-dark-gray: 0, 0%, 18%;
+	}
+}
+
+@layer {
+	.dark {
+		background-color: #333;
+		color: white;
+	}
+
+	.light {
+		background-color: #fff;
+		color: black;
+	}
+}
+
+::-webkit-resizer {
+	background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2212%22%20height%3D%2212%22%20viewBox%3D%220%200%2012%2012%22%20fill%3D%22none%22%3E%3Cpath%20fillRule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M10.3499%200.683514C10.7273%201.06101%2010.7273%201.67305%2010.3499%202.05054L2.05054%2010.3499C1.67305%2010.7273%201.06101%2010.7273%200.683514%2010.3499C0.306019%209.97236%200.30602%209.36032%200.683514%208.98283L8.98283%200.683514C9.36032%200.30602%209.97236%200.306019%2010.3499%200.683514Z%22%20fill%3D%22white%22%2F%3E%3Cpath%20fillRule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22M11.3165%206.48332C11.694%206.86081%2011.694%207.47285%2011.3165%207.85034L7.85034%2011.3165C7.47285%2011.694%206.86081%2011.694%206.48332%2011.3165C6.10582%2010.939%206.10582%2010.327%206.48332%209.94946L9.94946%206.48332C10.327%206.10582%2010.939%206.10582%2011.3165%206.48332Z%22%20fill%3D%22white%22%2F%3E%3C%2Fsvg%3E");
+	background-repeat: no-repeat;
+}
+
+@keyframes gradientMove {
+	0% {
+		background-position: 0% 50%;
+	}
+	100% {
+		background-position: 100% 50%;
+	}
+}

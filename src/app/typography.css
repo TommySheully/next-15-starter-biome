@@ -1,0 +1,326 @@
+@import "tailwindcss";
+
+@layer utilities {
+	/* Font family utilities */
+	.font-sans {
+		font-family: var(--font-family-sans);
+	}
+
+	.font-serif {
+		font-family: var(--font-family-serif);
+	}
+
+	.font-mono {
+		font-family: var(--font-family-mono);
+	}
+
+	.font-display {
+		font-family: var(--font-family-display);
+	}
+
+	.font-body {
+		font-family: var(--font-family-body);
+	}
+
+	.bold-sx {
+		font-size: 8px;
+		font-weight: 700;
+		line-height: 10px;
+	}
+
+	.bold-sm {
+		font-size: 10px;
+		font-weight: 700;
+		line-height: 14px;
+	}
+
+	.bold-s {
+		font-size: 12px;
+		font-weight: 700;
+		line-height: 16px;
+	}
+
+	.bold-m {
+		font-size: 14px;
+		font-weight: 700;
+		line-height: 18px;
+	}
+
+	.bold-base {
+		font-size: 16px;
+		font-weight: 700;
+		line-height: 20px;
+	}
+
+	.bold-l {
+		font-size: 18px;
+		font-weight: 700;
+		line-height: 24px;
+	}
+
+	.bold-xl {
+		font-size: 20px;
+		font-weight: 700;
+		line-height: 26px;
+	}
+
+	.bold-2xl {
+		font-size: 24px;
+		font-weight: 700;
+		line-height: 30px;
+	}
+
+	.bold-3xl {
+		font-size: 28px;
+		font-weight: 700;
+		line-height: 36px;
+	}
+
+	.bold-4xl {
+		font-size: 32px;
+		font-weight: 700;
+		line-height: 40px;
+	}
+
+	.bold-5xl {
+		font-size: 36px;
+		font-weight: 700;
+		line-height: 46px;
+	}
+
+	.bold-6xl {
+		font-size: 40px;
+		font-weight: 700;
+		line-height: 50px;
+	}
+
+	.semibold-sx {
+		font-size: 8px;
+		font-weight: 600;
+		line-height: 10px;
+	}
+
+	.semibold-sm {
+		font-size: 10px;
+		font-weight: 600;
+		line-height: 14px;
+	}
+
+	.semibold-s {
+		font-size: 12px;
+		font-weight: 600;
+		line-height: 16px;
+	}
+
+	.semibold-m {
+		font-size: 14px;
+		font-weight: 600;
+		line-height: 18px;
+	}
+
+	.semibold-base {
+		font-size: 16px;
+		font-weight: 600;
+		line-height: 20px;
+	}
+
+	.semibold-l {
+		font-size: 18px;
+		font-weight: 600;
+		line-height: 24px;
+	}
+
+	.semibold-xl {
+		font-size: 20px;
+		font-weight: 600;
+		line-height: 26px;
+	}
+
+	.semibold-2xl {
+		font-size: 24px;
+		font-weight: 600;
+		line-height: 30px;
+	}
+
+	.semibold-3xl {
+		font-size: 28px;
+		font-weight: 600;
+		line-height: 36px;
+	}
+
+	.semibold-4xl {
+		font-size: 32px;
+		font-weight: 600;
+		line-height: 40px;
+	}
+
+	.semibold-5xl {
+		font-size: 36px;
+		font-weight: 600;
+		line-height: 46px;
+	}
+
+	.semibold-6xl {
+		font-size: 40px;
+		font-weight: 600;
+		line-height: 50px;
+	}
+
+	.medium-sx {
+		font-size: 8px;
+		font-weight: 500;
+		line-height: 10px;
+	}
+
+	.medium-sm {
+		font-size: 10px;
+		font-weight: 500;
+		line-height: 14px;
+	}
+
+	.medium-s {
+		font-size: 12px;
+		font-weight: 500;
+		line-height: 16px;
+	}
+
+	.medium-m {
+		font-size: 14px;
+		font-weight: 500;
+		line-height: 18px;
+	}
+
+	.medium-base {
+		font-size: 16px;
+		font-weight: 500;
+		line-height: 20px;
+	}
+
+	.medium-l {
+		font-size: 18px;
+		font-weight: 500;
+		line-height: 24px;
+	}
+
+	.medium-xl {
+		font-size: 20px;
+		font-weight: 500;
+		line-height: 26px;
+	}
+
+	.medium-2xl {
+		font-size: 24px;
+		font-weight: 500;
+		line-height: 30px;
+	}
+
+	.medium-3xl {
+		font-size: 28px;
+		font-weight: 500;
+		line-height: 36px;
+	}
+
+	.medium-4xl {
+		font-size: 32px;
+		font-weight: 500;
+		line-height: 40px;
+	}
+
+	.medium-5xl {
+		font-size: 36px;
+		font-weight: 500;
+		line-height: 46px;
+	}
+
+	.medium-6xl {
+		font-size: 40px;
+		font-weight: 500;
+		line-height: 50px;
+	}
+
+	.regular-sx {
+		font-size: 8px;
+		font-weight: 400;
+		line-height: 10px;
+	}
+
+	.regular-sm {
+		font-size: 10px;
+		font-weight: 400;
+		line-height: 14px;
+	}
+
+	.regular-s {
+		font-size: 12px;
+		font-weight: 400;
+		line-height: 16px;
+	}
+
+	.regular-m {
+		font-size: 14px;
+		font-weight: 400;
+		line-height: 18px;
+	}
+
+	.regular-base {
+		font-size: 16px;
+		font-weight: 400;
+		line-height: 20px;
+	}
+
+	.regular-l {
+		font-size: 18px;
+		font-weight: 400;
+		line-height: 24px;
+	}
+
+	.regular-xl {
+		font-size: 20px;
+		font-weight: 400;
+		line-height: 26px;
+	}
+
+	.regular-2xl {
+		font-size: 24px;
+		font-weight: 400;
+		line-height: 30px;
+	}
+
+	.regular-3xl {
+		font-size: 28px;
+		font-weight: 400;
+		line-height: 36px;
+	}
+
+	.regular-4xl {
+		font-size: 32px;
+		font-weight: 400;
+		line-height: 40px;
+	}
+
+	.regular-5xl {
+		font-size: 36px;
+		font-weight: 400;
+		line-height: 46px;
+	}
+
+	.regular-6xl {
+		font-size: 40px;
+		font-weight: 400;
+		line-height: 50px;
+	}
+
+	.uppercase-semibold-base {
+		font-size: 16px;
+		font-weight: 600;
+		line-height: 20px;
+		text-transform: uppercase;
+	}
+
+	.uppercase-semibold-medium {
+		font-size: 14px;
+		font-weight: 600;
+		line-height: 18px;
+		text-transform: uppercase;
+	}
+}
