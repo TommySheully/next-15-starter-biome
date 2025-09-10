@@ -1,5 +1,16 @@
 {
 	"common": {
-		"no_data": "No data"
+		"no_data": "No data",
+		"close": "Close"
+	},
+	"components": {
+		"form": {
+			"input": {
+				"password_visibility": "Toggle password visibility"
+			}
+		}
+	},
+	"placeholder": {
+		"search": "Search"
 	}
 }
